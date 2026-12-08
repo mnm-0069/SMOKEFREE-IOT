@@ -1,0 +1,1 @@
+import type{Weights}from'../types.js';export const defaultWeights:Weights={motion:40,smoke:30,heart:20,location:10};export function scoreProbability(s:{motion:number;smoke:number;heart:number;location:number},w:Weights){return Math.round(Math.max(0,Math.min(100,(s.motion*w.motion+s.smoke*w.smoke+s.heart*w.heart+s.location*w.location)/100)));}

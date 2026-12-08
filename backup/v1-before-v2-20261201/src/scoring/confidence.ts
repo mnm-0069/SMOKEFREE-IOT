@@ -1,0 +1,1 @@
+export function scoreConfidence(x:{motionOk:boolean;smokeOk:boolean;heartAvailable:boolean;gpsValid:boolean;packetAgeMs:number}){const available=(x.motionOk?25:0)+(x.smokeOk?25:0)+(x.heartAvailable?25:0)+(x.gpsValid?15:0);const freshness=x.packetAgeMs<1500?1:Math.max(.25,1-(x.packetAgeMs-1500)/10000);return Math.round(Math.max(0,Math.min(100,available+10*freshness))*freshness);}

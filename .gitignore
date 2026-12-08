@@ -1,0 +1,17 @@
+node_modules/
+dist/
+**/.env
+**/*.tsbuildinfo
+backend/data/
+.DS_Store
+# Local credentials and private runtime data
+**/.env*
+!**/.env.example
+backend/data/
+backend/exports/
+firmware/wristband_wifi/withDetails/
+
+# Generated build output and editor state
+**/node_modules/
+**/dist/
+frontend/tsconfig.tsbuildinfo

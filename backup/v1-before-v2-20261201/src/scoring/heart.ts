@@ -1,0 +1,1 @@
+export function scoreHeart(bpm:number,ir:number){const available=ir>5000&&bpm>=40&&bpm<=200;if(!available)return{score:0,available:false};return{score:Math.round(Math.min(100,Math.max(0,(bpm-70)*1.2))),available:true};}
